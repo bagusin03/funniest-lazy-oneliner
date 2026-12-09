@@ -7,7 +7,12 @@ Stdlib only, offline, deterministic.
 
 import os
 
+MAX_CHARS = 200  # competition cap: entry must be 1–200 characters
+
 ENTRY = "I set five alarms to wake up early, snoozed all five, then set a sixth just to apologize to the first five."
+
+assert "\n" not in ENTRY, "entry must be a single line"
+assert 1 <= len(ENTRY) <= MAX_CHARS, "entry must be 1–200 characters"
 
 
 def main() -> None:
